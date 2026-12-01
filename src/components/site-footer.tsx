@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { GitHubIcon } from '@/components/github-icon';
 import { LanguageMenu } from '@/components/language-menu';
 
-const REPOSITORY_URL = 'https://github.com/xianghongai/agent-weave';
+const REPOSITORY_URL = 'https://github.com/agent-nota/agent-weave';
 
 /**
  * 紧凑的单行页脚，用顶部边框和底色与内容区分开，与页眉呼应。

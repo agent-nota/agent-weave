@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md)
 
-[![CI](https://github.com/xianghongai/agent-weave/actions/workflows/ci.yml/badge.svg)](https://github.com/xianghongai/agent-weave/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/xianghongai/agent-weave)](LICENSE)
+[![CI](https://github.com/agent-nota/agent-weave/actions/workflows/ci.yml/badge.svg)](https://github.com/agent-nota/agent-weave/actions/workflows/ci.yml) [![License](https://img.shields.io/github/license/agent-nota/agent-weave)](LICENSE)
 
 One set of permission rules, woven into every agent.
 
